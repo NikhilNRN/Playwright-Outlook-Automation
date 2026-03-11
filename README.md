@@ -4,7 +4,7 @@
 # **Playwright Outlook Automation**
 
 This project automates sending an email through **Microsoft Outlook Web** using **Playwright**.  
-Because Outlook uses dynamic UI variants and requires manual authentication (including MFA), the flow is designed to log in manually once and let Playwright take over after the mailbox loads.
+Because Outlook uses dynamic UI variants and requires manual authentication (including MFA), the flow is designed to authenticate manually once and let Playwright take over after the mailbox loads.
 
 ---
 
