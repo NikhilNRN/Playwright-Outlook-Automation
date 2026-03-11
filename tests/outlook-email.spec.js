@@ -12,7 +12,7 @@ test("Login manually, then draft and send an email in Outlook", async ({ page })
 
   // Enter email
   await page.getByPlaceholder("Email, phone, or Skype")
-    .fill("981243@cognizant.com");
+    .fill(process.env.EMAIL);
   await page.getByRole("button", { name: "Next" }).click();
 
   // Enter password
