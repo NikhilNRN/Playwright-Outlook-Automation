@@ -1,0 +1,23 @@
+{
+  "name": "outlook-playwright-automation",
+  "version": "1.0.0",
+  "description": "Automate Outlook login and email drafting using Playwright + Node.js",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "login": "node scripts/login-outlook.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "playwright": "^1.43.0"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
